@@ -89,7 +89,7 @@ Om bhur bhuvah svah । Meditamos en el excelso resplandor del sol । para que 
         maximoEnsayo: 120
     },
 
-   /* ---------- Cartas por número de ingreso ---------- */
+   /* ---------- Cartas por número de ingreso , He dejado valores grandes para que no aparezcan de momento ---------- */
     cartas: {
         servicioIP: 'https://api.ipify.org?format=json',
         guardarIPEnClaro: false,      /* true = se guarda la IP tal cual */
@@ -97,14 +97,14 @@ Om bhur bhuvah svah । Meditamos en el excelso resplandor del sol । para que 
         ventana: 'width=420,height=200',
         ensayo: 0,                    /* ocasión simulada en modo ensayo (o ?ocasion=3 en la dirección) */
         lista: [
-            { ocasion: 3,  archivo: 'carta3.html'  },
-           { ocasion: 27,  archivo: 'carta27.html'  },
-           { ocasion: 39,  archivo: 'carta39.html'  },
-           { ocasion: 51,  archivo: 'carta51.html'  },
-           { ocasion: 63,  archivo: 'carta63.html'  },
-           { ocasion: 75,  archivo: 'carta75.html'  },
-           { ocasion: 99,  archivo: 'carta75.html'  },
-           { ocasion: 100,  archivo: 'carta87.html'  }
+            { ocasion: 300000,  archivo: 'carta3.html'  },
+           { ocasion: 2700000,  archivo: 'carta27.html'  },
+           { ocasion: 3900000,  archivo: 'carta39.html'  },
+           { ocasion: 5100000,  archivo: 'carta51.html'  },
+           { ocasion: 6300000,  archivo: 'carta63.html'  },
+           { ocasion: 7500000,  archivo: 'carta75.html'  },
+           { ocasion: 9900000,  archivo: 'carta75.html'  },
+           { ocasion: 10000000,  archivo: 'carta87.html'  }
       
         ]
     }
